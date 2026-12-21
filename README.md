@@ -6,7 +6,7 @@
 
 I build backend systems, developer infrastructure, and reliability-focused tools using **Java**, **Go**, and **Rust**.
 
-[About](#about) · [Core Stack](#core-stack) · [Engineering Focus](#engineering-focus) · [Contact](#contact)
+[About](#about) · [Featured Work](#featured-work) · [Core Stack](#core-stack) · [Engineering Focus](#engineering-focus) · [Contact](#contact)
 
 </div>
 
@@ -19,6 +19,15 @@ Backend-focused software engineer interested in distributed systems, developer t
 I enjoy working on systems where concurrency, failure handling, performance, observability, and clear architectural boundaries matter as much as feature development.
 
 My current work includes backend services, infrastructure tooling, static analysis, production scenario testing, and security-aware CI/CD pipelines.
+
+## Featured Work
+
+| Project | Stack | Focus |
+| :--- | :--- | :--- |
+| [**wreckr**](https://github.com/shaig-mahmudov/wreckr) | Go · k6 · Redis · PostgreSQL · Next.js | Production failure-scenario testing for load spikes, race conditions, retry storms, and broken idempotency (with 13 ADRs). |
+| [**graphine**](https://github.com/shaig-mahmudov/graphine) | Rust · Java (JDT) · MCP | Local-first code intelligence & MCP server giving AI coding agents structural context and evidence without uploading source code. |
+| [**themis-engine**](https://github.com/shaig-mahmudov/themis-engine) | Java 21 · Spring Boot 3.5 · Redis | Deterministic tabletop RPG rules engine guarded by 28 ArchUnit rules, Flyway migrations, Testcontainers, and Prometheus metrics. |
+| [**loopin-api**](https://github.com/the-loopin/loopin-api) | Java · Spring Boot · Cloud Run | Team-built backend for event discovery & real-time chat with 75% JaCoCo gate, OWASP Dependency-Check, and Trivy scanning. |
 
 ## Core Stack
 
@@ -56,7 +65,7 @@ My current work includes backend services, infrastructure tooling, static analys
 
 </div>
 
-## Reliability and Testing
+### Reliability and Testing
 
 <div align="center">
 
